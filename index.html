@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Домотека · строительство загородных домов</title>
+<meta name="description" content="Проектируем и строим загородные дома. Проект подстраиваем под ваши пожелания и бюджет, менеджер ведёт до сдачи.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Строим загородные дома в Краснодаре">
+<meta property="og:description" content="Проектируем и строим загородные дома. Проект подстраиваем под ваши пожелания и бюджет, менеджер ведёт до сдачи.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%276%27 width=%2720%27 height=%2720%27 rx=%275%27 fill=%27%23b4763a%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --c-canvas: #eef0f2; --c-surface: #ffffff; --c-ink: #171a1d; --c-ink-soft: #6b7078; --c-accent: #b4763a; --c-accent-ink: #fbf6ef; --c-accent-deep: #b4763a; --f-display: "Geologica", "Arial", system-ui, sans-serif; --f-text: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
+</style>
+<link rel="stylesheet" href="style-lite.css">
+<style id="fix-lite">
+/* Патч-слой для каркаса «Лайт» (vibe-sait).
+   Лечит повторяющиеся дефекты шаблона:
+   1) на ноутбуках при 100% первый экран выше окна: обложка обрезается, три факта уходят под сгиб;
+   2) заголовок и отступы первого экрана не учитывают высоту окна, поэтому на 1280x641 всё крупно;
+   3) между текстом и фото на широких экранах лишний воздух.
+   Цвета, шрифты и композиция остаются сайта. */
+
+@media (min-width: 861px) {
+  .s-hero {
+    gap: clamp(32px, 4vw, 64px);
+    padding-block: 40px 36px;
+    min-height: calc(100svh - 68px - 69px);
+  }
+  .s-hero h1 { font-size: clamp(2rem, 3.9vw, 3.9rem); }
+  .s-lead { margin-top: 16px; }
+  .s-actions { margin-top: 24px; }
+}
+
+/* Короткое окно: ужимаем первый экран по высоте, иначе факты под сгибом. */
+@media (min-width: 861px) and (max-height: 850px) {
+  .s-hero { padding-block: 28px; }
+  .s-hero h1 { font-size: clamp(2rem, 6.6svh, 3.4rem); line-height: 1.06; }
+  .s-eyebrow { margin-bottom: 12px; font-size: .76rem; }
+  .s-lead { margin-top: 12px; font-size: 1rem; line-height: 1.5; max-width: 36em; }
+  .s-actions { margin-top: 18px; }
+  .s-hero__img { align-self: stretch; display: flex; align-items: center; }
+  .s-hero__img img {
+    aspect-ratio: auto;
+    width: 100%;
+    height: calc(100svh - 205px);
+    max-height: 569px;
+    object-position: 50% 42%;
+  }
+  .s-facts { padding-block: 14px; }
+}
+
+/* Узкий десктоп: три факта должны остаться в одну строку, иначе последний уходит под сгиб. */
+@media (min-width: 861px) and (max-width: 1100px) {
+  .s-facts li { font-size: .86rem; padding-inline: 10px; }
+  .s-facts li:first-child { padding-left: 0; }
+}
+
+/* ---- фотографии: все одного размера ------------------------------------- */
+/* В шаблоне первая фотография шире остальных (1.3fr), из-за чего она крупнее
+   и блок выглядит негармонично. Делаем три равных колонки. */
+.s-photos { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 860px) {
+  .s-photos { grid-template-columns: 1fr; }
+  .s-photos figure:first-child { grid-column: auto; }
+}
+
+</style>
+</head>
+<body class="s-lite" id="top" data-wa="79282267072" data-tg="https://t.me/domoteka_rnd" data-max="" data-msg-channel="wa" data-msg-user="79282267072">
+<header class="s-bar" data-s-bar>
+  <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Домотека</a>
+  <div class="s-bar__right">
+    <a class="s-bar__tel" href="tel:88005114483">8 (800) 511-44-83</a>
+    <a class="s-btn s-btn--sm" href="#contacts">Оставить заявку</a>
+  </div>
+</header>
+<main>
+  <section class="s-hero">
+    <div class="s-hero__text">
+      <p class="s-eyebrow">Новороссийская улица, 240/2</p>
+      <h1>Строим загородные дома в Краснодаре</h1>
+      <p class="s-lead">Проектируем и строим загородные дома. Проект подстраиваем под ваши пожелания и бюджет, менеджер ведёт до сдачи.</p>
+      <div class="s-actions"><a class="s-btn" href="#contacts">Оставить заявку</a><a class="s-link" href="#prices">Цены</a></div>
+    </div>
+    <figure class="s-hero__img"><img class="" src="assets/hero.webp" alt="Дом А-фрейм и выставочный дом «Домотека» в Краснодаре" decoding="async" style="object-position:60% 45%" fetchpriority="high"></figure>
+  </section>
+
+  <ul class="s-facts"><li>Проекты от 4 450 000 ₽</li><li>Барнхаусы и А-фрейм</li><li>Дома по проектам</li></ul>
+
+  <section class="s-section" id="prices">
+    <header class="s-section__head"><h2>Проекты и цены</h2><p>Десять проектов с ценами из карточки. Точную стоимость по вашему участку уточняйте.</p></header>
+    <div class="s-board"><div class="s-board__group">
+      <h3 class="s-board__title">Проекты</h3>
+      <ul class="s-board__list">
+        <li class="s-board__row"><span class="s-board__name">Глэмпинг барнхаус 6×7</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">11 520 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Париж</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">6 542 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Эльбрус</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">6 450 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Глэмпинг, А-фрейм 6×6</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 950 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Фишт</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 320 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Архыз</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 223 800 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Сидней</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">5 010 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Венеция</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 630 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Манчестер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 600 000 ₽</span></li>
+        <li class="s-board__row"><span class="s-board__name">Пекин</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">4 450 000 ₽</span></li>
+      </ul>
+    </div></div>
+    <p class="s-note">Цены с карточки на Яндекс.Картах, обновлены 22 сентября. Точную стоимость по вашему проекту уточняйте.</p>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Этапы работы</h2></header>
+    <ol class="s-steps">
+      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Проект</h3><p>Подбираем проект с учётом пожеланий и бюджета.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Строительство</h3><p>Бригада строит дом по проекту.</p></li>
+      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Сдача</h3><p>Передаём готовый дом, участок убран.</p></li>
+    </ol>
+  </section>
+
+  <section class="s-photos" aria-label="Фото"><figure><img class="" src="assets/house1.webp" alt="Дом А-фрейм зимой" loading="lazy" decoding="async"><figcaption>А-фрейм на участке</figcaption></figure><figure><img class="" src="assets/house2.webp" alt="Деревянный дом с террасой и садом" loading="lazy" decoding="async"><figcaption>Дом с террасой</figcaption></figure><figure><img class="" src="assets/house3.webp" alt="Терраса с видом на горы" loading="lazy" decoding="async"><figcaption>Терраса с видом</figcaption></figure></section>
+
+  <section class="s-section">
+    <header class="s-section__head"><h2>Как работаем</h2></header>
+    <ul class="s-promises">
+      <li><h3>Проект под ваши пожелания</h3><p>Учитываем бюджет и пожелания, проект меняем под вас.</p></li>
+      <li><h3>Менеджер ведёт до сдачи</h3><p>Остаётся на связи на всех этапах.</p></li>
+      <li><h3>Бригада монтажников</h3><p>Строит дом и убирает участок после стройки.</p></li>
+    </ul>
+  </section>
+
+  <section class="s-section">
+    <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">5,0</span><span class="s-reviews__stars" style="--r: 5" aria-label="рейтинг 5,0 из 5"></span><span class="s-reviews__count">171 отзыв</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/domoteka/88234382540/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
+    <ul class="s-reviews">
+      <li><blockquote>«Не смотря на отвратительные погодные условия, работы велись быстро и качественно, дом построили буквально за 10 дней! Качество впечатляет! Ребята большие молодцы! Компания супер!»</blockquote><p class="s-reviews__who">Валерий Конорезов · 16 декабря</p></li>
+      <li><blockquote>«Заказывали дом в этой компании. Всем очень довольны. Работа выполнена качественно и в срок. По ходу строительства все обговаривали, ко всему прислушивались. Компанию советую!»</blockquote><p class="s-reviews__who">Оксана Холявко · 26 ноября</p></li>
+      <li><blockquote>«День добрый. Отлично всё сделано, менеджер популярно и доходчиво объяснил, бригады сделали работу качественно и территорию не захламили»</blockquote><p class="s-reviews__who">вячеслав ж. · 26 ноября</p></li>
+    </ul>
+    <p class="s-note">Отзывы с карточки на Яндекс.Картах, без правок.</p>
+  </section>
+
+  <section class="s-section" id="contacts">
+    <header class="s-section__head"><h2>Контакты</h2></header>
+    <div class="s-contacts">
+      <dl>
+        <div><dt>Адрес</dt><dd>Новороссийская улица, 240/2, Краснодар</dd></div>
+        <div><dt>Часы</dt><dd>ежедневно 09:00-18:00</dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:88005114483">8 (800) 511-44-83</a></dd></div>
+      </dl>
+      <div class="s-contacts__actions">
+        <a class="s-btn" href="tel:88005114483">Оставить заявку</a>
+        <a class="s-btn s-btn--ghost" data-s-msg="msg" href="#">Написать в WhatsApp</a>
+        
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="s-foot"><p>Домотека · Краснодар</p><p>Загородные дома в Краснодаре</p></footer>
+<script src="style.js" defer></script>
+<script id="msg-route">
+(function () {
+  var channel = document.body.dataset.msgChannel;
+  var user = document.body.dataset.msgUser || '';
+  if (!channel || channel === 'copy') return;
+  addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('[data-s-msg]') : null;
+    if (!a) return;
+    e.preventDefault();
+    e.stopPropagation();
+    var brand = ((document.querySelector('.s-bar__brand') || {}).textContent || '').trim();
+    var text = 'Здравствуйте! Пишу с сайта «' + brand + '».';
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function () {});
+    var base = channel === 'wa' ? 'https://wa.me/' : channel === 'max' ? 'https://max.ru/' : channel === 'vk' ? 'https://vk.me/' : 'https://t.me/';
+    window.open(channel === 'wa' ? base + user + '?text=' + encodeURIComponent(text) : base + user, '_blank', 'noopener');
+  }, true);
+})();
+</script>
+</body>
+</html>
